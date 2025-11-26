@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BEX Logistics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="brand">
+          <img src="./assets/logo.png" alt="BEX" class="brand__logo" />
+        </div>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#" class="nav__link" data-i18n="navService">Service</a>
+          <a href="#" class="nav__link" data-i18n="navPricing">Pricing</a>
+          <a href="#" class="nav__link" data-i18n="navTrack">Track</a>
+          <a href="#" class="nav__link" data-i18n="navAbout">About</a>
+          <a href="#" class="nav__link nav__link--signin" data-i18n="navSignIn">Sign In</a>
+          <a href="#" class="nav__cta" data-i18n="navTrackPackage">Track Package</a>
+        </nav>
+        <label class="language-switch" for="language-select">
+          <select id="language-select" class="language-switch__select" aria-label="Language selector">
+            <option value="en" selected>English</option>
+            <option value="ar">العربية</option>
+          </select>
+        </label>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </header>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#" class="mobile-nav__link" data-i18n="navService">Service</a>
+        <a href="#" class="mobile-nav__link" data-i18n="navPricing">Pricing</a>
+        <a href="#" class="mobile-nav__link" data-i18n="navTrack">Track</a>
+        <a href="#" class="mobile-nav__link" data-i18n="navAbout">About</a>
+        <a href="#" class="mobile-nav__link" data-i18n="navSignIn">Sign In</a>
+        <a href="#" class="mobile-nav__cta" data-i18n="navTrackPackage">Track Package</a>
+      </nav>
+
+      <main class="hero">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            <span data-i18n="heroTitleLine1">Intelligence at</span>
+            <span class="hero__title--accent" data-i18n="heroTitleLine2">Every Mile</span>
+          </h1>
+          <p class="hero__description" data-i18n="heroDescription">
+            BEX is a Saudi-born, technology-driven logistics platform redefining how businesses move goods
+            across the Kingdom. Our asset-light, data-powered solutions deliver speed, visibility, and
+            scalability — turning logistics into your competitive advantage.
+          </p>
+          <a href="#" class="hero__cta" data-i18n="heroTrackPackage">Track Package</a>
+        </div>
+        <div class="hero__visual">
+          <video
+            class="hero__video"
+            src="./assets/hero-video.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-hidden="true"
+          ></video>
+        </div>
+      </main>
+
+      <section class="why" id="why-bex">
+        <div class="why__inner">
+          <h2 class="why__title" data-i18n="whyTitle">Why choose BEX</h2>
+          <div class="why__cluster">
+            <div class="why__video">
+              <video
+                src="./assets/hero-video.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                aria-hidden="true"
+              ></video>
+
+              <div class="why__feature why__feature--1">
+                <button class="why__trigger" type="button" aria-expanded="false">
+                  <img src="./assets/icons/icon1.png" alt="" />
+                </button>
+                <div class="why__card">
+                  <h3 data-i18n="whyFeature1Title">Real-Time Tracking</h3>
+                  <p data-i18n="whyFeature1Body">
+                    Track every shipment live with instant updates and ePOD confirmation.
+                  </p>
+                </div>
+              </div>
+
+              <div class="why__feature why__feature--2">
+                <button class="why__trigger" type="button" aria-expanded="false">
+                  <img src="./assets/icons/icon2.png" alt="" />
+                </button>
+                <div class="why__card">
+                  <h3 data-i18n="whyFeature2Title">Availability 24/7</h3>
+                  <p data-i18n="whyFeature2Body">
+                    Always on — logistics that never sleep, powered by technology and agility.
+                  </p>
+                </div>
+              </div>
+
+              <div class="why__feature why__feature--3">
+                <button class="why__trigger" type="button" aria-expanded="false">
+                  <img src="./assets/icons/icon3.png" alt="" />
+                </button>
+                <div class="why__card">
+                  <h3 data-i18n="whyFeature3Title">Lightning Fast Express</h3>
+                  <p data-i18n="whyFeature3Body">Same-day pickup and nationwide delivery at lightning speed.</p>
+                </div>
+              </div>
+
+              <div class="why__feature why__feature--4">
+                <button class="why__trigger" type="button" aria-expanded="false">
+                  <img src="./assets/icons/icon1.png" alt="" />
+                </button>
+                <div class="why__card">
+                  <h3 data-i18n="whyFeature4Title">GPS Visibility</h3>
+                  <p data-i18n="whyFeature4Body">Follow every parcel every step of the way with live GPS tracking.</p>
+                </div>
+              </div>
+
+              <div class="why__feature why__feature--5">
+                <button class="why__trigger" type="button" aria-expanded="false">
+                  <img src="./assets/icons/icon2.png" alt="" />
+                </button>
+                <div class="why__card">
+                  <h3 data-i18n="whyFeature5Title">Expert Support</h3>
+                  <p data-i18n="whyFeature5Body">
+                    Our logistics experts are available around the clock to keep your business moving.
+                  </p>
+                </div>
+              </div>
+
+              <div class="why__feature why__feature--6">
+                <button class="why__trigger" type="button" aria-expanded="false">
+                  <img src="./assets/icons/icon3.png" alt="" />
+                </button>
+                <div class="why__card">
+                  <h3 data-i18n="whyFeature6Title">Best Rate</h3>
+                  <p data-i18n="whyFeature6Body">Smart, asset-light operations deliver cost-efficient solutions without compromise.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="why__lead" data-i18n="whyLead">
+            BEX delivers logistics that work smarter, not harder. With an asset-light model, AI-powered planning,
+            and real-time tracking, we help businesses move faster, scale effortlessly, and stay in full control
+            — anywhere across Saudi Arabia.
+          </p>
+        </div>
+      </section>
+
+      <section class="process" id="process">
+        <video
+          class="process__video"
+          src="./assets/process.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          aria-hidden="true"
+        ></video>
+        <div class="process__overlay"></div>
+        <div class="process__content">
+          <h2 class="process__title" data-i18n="processTitle">Simple Process</h2>
+          <p class="process__lead" data-i18n="processBody">
+            At BEX, we simplify logistics through intelligent automation and seamless digital workflows. From order creation to delivery confirmation, every step is managed efficiently within one unified platform — ensuring speed, accuracy, and complete visibility.
+          </p>
+          <div class="process__steps">
+            <article class="process__step">
+              <div class="process__icon">
+                <img src="./assets/icons/icon1.png" alt="" />
+              </div>
+              <h3 data-i18n="processStep1Title">Pack Your Item</h3>
+              <p data-i18n="processStep1Body">
+                Securely package your item and schedule a pickup at your convenience.
+              </p>
+            </article>
+            <article class="process__step">
+              <div class="process__icon">
+                <img src="./assets/icons/icon2.png" alt="" />
+              </div>
+              <h3 data-i18n="processStep2Title">Handoff to BEX</h3>
+              <p data-i18n="processStep2Body">
+                Our couriers collect, scan, and assign your shipment to the optimal delivery route.
+              </p>
+            </article>
+            <article class="process__step">
+              <div class="process__icon">
+                <img src="./assets/icons/icon3.png" alt="" />
+              </div>
+              <h3 data-i18n="processStep3Title">Track &amp; Deliver</h3>
+              <p data-i18n="processStep3Body">
+                Monitor real-time progress with live status updates through to proof of delivery.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="testimonials__inner">
+          <h2 class="testimonials__title" data-i18n="testimonialsTitle">Testimonial</h2>
+          <p class="testimonials__subtitle" data-i18n="testimonialsSubtitle">What Our Customers Say</p>
+          <p class="testimonials__lead" data-i18n="testimonialsLead">
+            Join thousands of satisfied customers who trust BEX for their shipping needs.
+          </p>
+          <div class="testimonials__grid">
+            <article class="testimonial-card">
+              <div class="testimonial-card__stars" aria-hidden="true">
+                <span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span>
+              </div>
+              <p class="testimonial-card__quote" data-i18n="testimonial1Quote">
+                “BEX transformed our last-mile operations — faster deliveries and real-time visibility that actually works.”
+              </p>
+              <div class="testimonial-card__profile">
+                <div class="testimonial-card__avatar" aria-hidden="true"></div>
+                <div>
+                  <p class="testimonial-card__name" data-i18n="testimonial1Name">Sara Al-Harthi</p>
+                  <p class="testimonial-card__role" data-i18n="testimonial1Role">Operations Lead, Noor Retail (Riyadh)</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-card__stars" aria-hidden="true">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="testimonial-card__quote" data-i18n="testimonial2Quote">
+                “We’ve used several logistics providers before, but BEX stands out for its reliability and clear communication. Everything just works.”
+              </p>
+              <div class="testimonial-card__profile">
+                <div class="testimonial-card__avatar" aria-hidden="true"></div>
+                <div>
+                  <p class="testimonial-card__name" data-i18n="testimonial2Name">Faisal Mansour</p>
+                  <p class="testimonial-card__role" data-i18n="testimonial2Role">Supply Chain Manager, Gulf Pharma</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-card__stars" aria-hidden="true">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="testimonial-card__quote" data-i18n="testimonial3Quote">
+                “Our shipments are now faster, transparent, and stress-free. BEX’s platform really simplified the whole process for our team.”
+              </p>
+              <div class="testimonial-card__profile">
+                <div class="testimonial-card__avatar" aria-hidden="true"></div>
+                <div>
+                  <p class="testimonial-card__name" data-i18n="testimonial3Name">Maya Kader</p>
+                  <p class="testimonial-card__role" data-i18n="testimonial3Role">Founder, Little Loft Market (Jeddah)</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact__overlay"></div>
+        <div class="contact__panel">
+          <form class="contact__form" novalidate>
+            <div class="contact__field">
+              <label for="first-name" data-i18n="contactFirstNameLabel">First name <span>*</span></label>
+              <input id="first-name" name="first-name" type="text" required placeholder="First name" />
+            </div>
+            <div class="contact__field">
+              <label for="last-name" data-i18n="contactLastNameLabel">Last name <span>*</span></label>
+              <input id="last-name" name="last-name" type="text" required placeholder="Last name" />
+            </div>
+            <div class="contact__field">
+              <label for="email" data-i18n="contactEmailLabel">Email <span>*</span></label>
+              <input id="email" name="email" type="email" required placeholder="email" />
+            </div>
+            <div class="contact__field">
+              <label for="company" data-i18n="contactCompanyLabel">Company name <span>*</span></label>
+              <input id="company" name="company" type="text" required placeholder="Company name" />
+            </div>
+            <div class="contact__field">
+              <label for="phone" data-i18n="contactPhoneLabel">Phone number <span>*</span></label>
+              <input id="phone" name="phone" type="tel" required placeholder="Phone number" />
+            </div>
+            <div class="contact__field">
+              <label for="shipments" data-i18n="contactShipmentsLabel">Number of shipments <span>*</span></label>
+              <select id="shipments" name="shipments" required>
+                <option value="" disabled selected data-i18n="contactShipmentsPlaceholder">Number of shipments</option>
+                <option value="1-10">1-10</option>
+                <option value="11-50">11-50</option>
+                <option value="51-200">51-200</option>
+                <option value="200+">200+</option>
+              </select>
+            </div>
+            <button class="contact__submit" type="submit" data-i18n="contactSubmit">Send</button>
+          </form>
+        </div>
+      </section>
+
+      <footer class="footer" id="footer">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <img src="./assets/logo.png" alt="BEX" />
+            <p data-i18n="footerIntro">
+              Delivering excellence across the globe with speed, security, and reliability.
+            </p>
+            <div class="footer__social">
+              <a href="#" aria-label="Facebook" class="footer__social-link"></a>
+              <a href="#" aria-label="Twitter" class="footer__social-link"></a>
+              <a href="#" aria-label="Instagram" class="footer__social-link"></a>
+              <a href="#" aria-label="LinkedIn" class="footer__social-link"></a>
+            </div>
+          </div>
+          <div class="footer__columns">
+            <div class="footer__column">
+              <h3 data-i18n="footerServices">Services</h3>
+              <a href="#" data-i18n="footerService1">Express Delivery</a>
+              <a href="#" data-i18n="footerService2">Standard Shipping</a>
+              <a href="#" data-i18n="footerService3">International</a>
+              <a href="#" data-i18n="footerService4">Freight</a>
+            </div>
+            <div class="footer__column">
+              <h3 data-i18n="footerCompany">Company</h3>
+              <a href="#" data-i18n="footerAbout">About Us</a>
+              <a href="#" data-i18n="footerCareers">Careers</a>
+              <a href="#" data-i18n="footerPress">Press</a>
+              <a href="#" data-i18n="footerBlog">Blog</a>
+            </div>
+            <div class="footer__column">
+              <h3 data-i18n="footerSupport">Support</h3>
+              <a href="#" data-i18n="footerHelp">Help Center</a>
+              <a href="#" data-i18n="footerTrack">Track Package</a>
+              <a href="#" data-i18n="footerContact">Contact Us</a>
+              <a href="#" data-i18n="footerFaq">FAQs</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>&copy; <span id="current-year"></span> BEX Logistics. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
+
